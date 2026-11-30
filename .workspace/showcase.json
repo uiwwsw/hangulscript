@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "id": "koreanscript",
+  "id": "hangulscript",
   "visibility": "public",
   "name": "한글스크립트",
   "category": "개발 도구",
