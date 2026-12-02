@@ -1,3 +1,3 @@
 {
-  "description": "Experimental Korean sentence-style language (.hgs) that is converted to TypeScript; type checking and JS/.d.ts output are done by the TypeScript compiler. CLI, Vite plugin, VS Code extension."
+  "description": "한글 문장으로 쓴 .hgs 코드를 TypeScript로 변환하고 TypeScript 컴파일러로 검사해 JavaScript와 .d.ts를 만드는 실험적 프로그래밍 언어입니다. 웹 플레이그라운드, CLI, Vite 플러그인, VS Code 확장을 제공합니다."
 }
