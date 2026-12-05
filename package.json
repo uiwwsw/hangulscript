@@ -1,6 +1,6 @@
 {
   "name": "@uiwwsw/hangulscript",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Korean programming language that compiles to TypeScript: write .hgs code in Hangul sentences, type-check it with the TypeScript compiler and emit JavaScript and .d.ts. CLI, Node loader, Vite plugin and VS Code extension.",
   "license": "MIT",
   "type": "module",
