@@ -2,7 +2,7 @@
   "name": "hangulscript-vscode",
   "displayName": "한글스크립트 · HangulScript",
   "description": "VS Code support for HangulScript (.hgs), a Korean sentence-style language that compiles to TypeScript: syntax highlighting, formatting, diagnostics from the TypeScript checker, completion, hover and go to definition. 한글스크립트 .hgs 문법 강조·포맷·TypeScript 기반 타입 검사",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "publisher": "uiwwsw",
   "license": "MIT",
   "engines": {
