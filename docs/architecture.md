@@ -80,7 +80,6 @@ JavaScript(ESM) + .d.ts
 | `site/compiler-worker.js`, `browser-checker.js` | 브라우저 Worker에서 `typescript`로 변환·검사. 타입 라이브러리(`lib.es2022.d.ts`)는 빌드 때 `scripts/type-libraries.js`가 모아 둡니다 |
 | `site/emitted-code.js` | 화면에 보여 줄 JavaScript를 만들고, 쓰이지 않는 기본 함수를 제외합니다 |
 | `site/runner.html`, `runner.js` | 실행 전용 iframe. 사용자 코드는 Worker에서 최대 2초 실행하며 부모 페이지에 접근하지 못합니다 |
-| `site/usage-analytics.js` | 방문 통계. 브라우저에서 동의를 선택한 뒤에만 동작합니다 |
 | `scripts/build-site.js`, `build-docs.js`, `standard-catalog.js` | 사이트와 문서 HTML, 표준 함수 목록 생성 |
 | `scripts/benchmark.js` | 변환 시간 측정 |
 | `scripts/build-vscode.js`, `run-editor-qa.js`, `release-metadata.js`, `verify-marketplace.js` | 확장 번들·테스트·릴리스 검증 |
