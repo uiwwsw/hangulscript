@@ -21,7 +21,8 @@
     "notes": [
       "0.x 버전이라 문법이 바뀔 수 있다."
     ],
-    "applicationCategory": "DeveloperApplication"
+    "applicationCategory": "DeveloperApplication",
+    "motion": "compile"
   },
   "links": [
     {
