@@ -6,7 +6,7 @@
   "category": "개발 도구",
   "symbol": "ㅎ",
   "color": "#2563eb",
-  "summary": "한글 문장으로 쓰고 TypeScript를 거쳐 JavaScript로 돌린다",
+  "summary": "한글 문장으로 쓰고, JavaScript로 변환한다",
   "description": "한글 문장과 들여쓰기로 프로그램을 쓰는 실험적 프로그래밍 언어. TypeScript로 바뀐 뒤 JavaScript로 실행된다.",
   "features": [
     "한글 문장과 들여쓰기로 코드 쓰기",
