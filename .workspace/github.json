@@ -1,3 +1,3 @@
 {
-  "description": "Korean programming language that compiles to TypeScript: write .hgs code in Hangul sentences, get TypeScript type checking, emit JavaScript and .d.ts. Web playground, CLI, Vite plugin and VS Code extension."
+  "description": "Korean programming language that compiles to TypeScript: write .hgs code in Hangul sentences, get TypeScript type checking, emit JavaScript and .d.ts. Runnable examples, web playground, CLI, Vite plugin and VS Code extension."
 }
